@@ -3,6 +3,7 @@
 from sklearn.model_selection import train_test_split #Essa função separa os dados em dois grupos: treinamento e teste.
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score #Essa função calcula a proporção de previsões corretas.
+from sklearn.neighbors import KNeighborsClassifier
 
 # 2. Preparar os dados
 # Cada fruta: [peso em gramas, código da cor]
