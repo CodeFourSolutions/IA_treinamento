@@ -166,3 +166,176 @@ O modelo ainda não representa um sistema confiável de identificação de fruta
 **Code Four Solutions**
 
 Projeto educacional de Inteligência Artificial desenvolvido com Python.
+
+
+
+# Artificial Intelligence Project — Fruit Classifier
+
+## About the Project
+
+This project aims to develop a simple Artificial Intelligence application using Python and Machine Learning techniques.
+
+The application uses a Decision Tree model to classify fruits based on specific features, such as weight and color code.
+
+The project is being developed step by step, focusing on learning the fundamentals of Python programming, data preparation, model training, and performance evaluation.
+
+## Project Goals
+
+- Learn the fundamentals of Artificial Intelligence.
+- Understand how Machine Learning works.
+- Prepare datasets for model training.
+- Train a classification model.
+- Make predictions using new data.
+- Evaluate model performance.
+- Apply good code organization and documentation practices.
+
+## Technologies Used
+
+- **Python** — programming language.
+- **scikit-learn** — Machine Learning library.
+- **Decision Tree Classifier** — classification algorithm based on decision trees.
+- **Visual Studio Code** — development environment.
+- **Git** — version control system.
+
+## How It Works
+
+The model receives numerical features describing a fruit:
+
+| Feature | Description |
+|---|---|
+| Weight | Fruit weight in grams |
+| Color code | Numerical value representing the fruit's color |
+
+Based on the examples provided during training, the model learns patterns and uses them to predict the category of a new fruit.
+
+The categories used in this stage are:
+
+- Apple
+- Orange
+- Banana
+
+## Project Structure
+
+```text
+Projetos_de_IA/
+├── .venv/
+├── minha_ia.py
+├── README.md
+└── README_EN.md
+```
+
+- `.venv/` — Python virtual environment.
+- `minha_ia.py` — main application source code.
+- `README.md` — Portuguese project documentation.
+- `README_EN.md` — English project documentation.
+
+> The `.venv` directory contains the Python virtual environment and should not be included in version control.
+
+## Requirements
+
+To run this project, you need:
+
+- Python 3
+- pip
+- Git (optional, for version control)
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd Projetos_de_IA
+```
+
+> Replace `REPOSITORY_URL` with the actual Git repository URL.
+
+### 2. Create a virtual environment
+
+```bash
+python3 -m venv .venv
+```
+
+### 3. Activate the virtual environment
+
+On Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### 4. Install the required library
+
+```bash
+python -m pip install scikit-learn
+```
+
+## How to Run
+
+With the virtual environment activated, run:
+
+```bash
+python minha_ia.py
+```
+
+The program will display the predictions made by the model and, depending on the development stage, information about its performance.
+
+## Machine Learning Concepts
+
+### Supervised Learning
+
+The model receives examples with known features and categories. During training, it uses these examples to learn how to classify new data.
+
+### Decision Tree
+
+A decision tree is a model that makes decisions based on conditions.
+
+Simplified example:
+
+```text
+Weight > 190 grams?
+├── Yes: Orange
+└── No: Check the color
+```
+
+### Training and Testing
+
+The dataset can be divided into two groups:
+
+- **Training set:** used to teach the model.
+- **Test set:** used to evaluate the model with examples that were not used during training.
+
+This separation helps determine whether the model can generalize to new data.
+
+## Project Status
+
+**In development.**
+
+The project is currently in its initial learning and implementation stage, covering the fundamentals of Machine Learning.
+
+Planned next steps include:
+
+- Splitting the dataset into training and testing sets.
+- Evaluating model accuracy.
+- Analyzing predictions.
+- Improving code organization.
+- Expanding the dataset.
+- Enhancing the classification model.
+
+## Disclaimer
+
+The data currently used are simplified educational examples.
+
+The model is not yet a reliable real-world fruit identification system. Its main purpose is to demonstrate the basic concepts of training and classification in Machine Learning.
+
+## Author
+
+**Code Four Solutions**
+
+Educational Artificial Intelligence project developed with Python.
+
