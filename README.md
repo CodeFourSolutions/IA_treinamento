@@ -1,73 +1,109 @@
+# 🍎 Fruit Classifier | Inteligência Artificial
 
-# Projeto de Inteligência Artificial — Classificador de Frutas
+**Sistema de classificação de frutas utilizando Machine Learning e Python.**
 
-## Sobre o projeto
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Supervised%20Learning-green)](https://scikit-learn.org/)
+[![Scikit-learn](https://img.shields.io/badge/Library-scikit--learn-orange)](https://scikit-learn.org/)
+[![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow)]()
 
-Este projeto tem como objetivo desenvolver uma aplicação simples de Inteligência Artificial utilizando Python e técnicas de aprendizado de máquina (*Machine Learning*).
+---
 
-A aplicação utiliza um modelo de árvore de decisão para classificar frutas com base em características fornecidas, como peso e código da cor.
+## 📌 Visão geral
 
-O projeto está sendo desenvolvido de forma gradual, com foco no aprendizado dos fundamentos da programação em Python, preparação de dados, treinamento de modelos e avaliação de resultados.
+O **Fruit Classifier** é um projeto educacional de Inteligência Artificial desenvolvido em Python, com o objetivo de explorar os fundamentos do aprendizado de máquina por meio da classificação de frutas.
 
-## Objetivos
+A aplicação utiliza um algoritmo de **Árvore de Decisão (*Decision Tree*)**, capaz de identificar padrões em dados de treinamento e realizar previsões com base nas características fornecidas.
 
-- Aprender os fundamentos de Inteligência Artificial.
-- Compreender o funcionamento do aprendizado de máquina.
-- Preparar dados para treinamento de modelos.
-- Treinar um modelo de classificação.
-- Realizar previsões com novos dados.
+Nesta etapa, o modelo utiliza atributos numéricos, como peso e código de cor, para classificar frutas em categorias predefinidas.
+
+O projeto está em desenvolvimento incremental, priorizando a compreensão dos conceitos fundamentais de Machine Learning e a aplicação de boas práticas de desenvolvimento de software.
+
+## 🎯 Objetivos
+
+- Implementar um modelo de classificação utilizando Machine Learning.
+- Compreender os fundamentos do aprendizado supervisionado.
+- Preparar e organizar dados para treinamento.
+- Treinar um modelo utilizando a biblioteca scikit-learn.
+- Realizar previsões a partir de novos dados.
 - Avaliar o desempenho do modelo.
-- Desenvolver boas práticas de organização e documentação de código.
+- Aplicar boas práticas de organização, documentação e versionamento.
 
-## Tecnologias utilizadas
+## ⚙️ Tecnologias
 
-- **Python** — linguagem de programação.
-- **scikit-learn** — biblioteca de aprendizado de máquina.
-- **Decision Tree Classifier** — algoritmo de classificação baseado em árvore de decisão.
-- **Visual Studio Code** — ambiente de desenvolvimento.
-- **Git** — controle de versão.
+| Tecnologia | Aplicação |
+|---|---|
+| Python | Desenvolvimento da aplicação |
+| scikit-learn | Implementação do modelo de Machine Learning |
+| Decision Tree | Algoritmo de classificação |
+| Visual Studio Code | Ambiente de desenvolvimento |
+| Git | Controle de versão |
 
-## Como funciona
+## 🧠 Funcionamento
 
-O modelo recebe características numéricas de uma fruta:
+O modelo recebe informações numéricas que representam características de uma fruta.
 
-| Característica | Descrição |
+| Atributo | Descrição |
 |---|---|
 | Peso | Peso da fruta em gramas |
-| Código da cor | Valor numérico que representa a cor |
+| Código de cor | Representação numérica da cor |
 
-Com base nos exemplos utilizados durante o treinamento, o modelo aprende padrões e utiliza esses padrões para prever a categoria de uma nova fruta.
+Durante o treinamento, o algoritmo analisa exemplos previamente classificados e identifica padrões associados a cada categoria.
 
-As categorias utilizadas nesta etapa são:
+Após o treinamento, o modelo pode receber novos dados e produzir uma previsão de classificação.
 
-- Maçã
-- Laranja
-- Banana
+### Categorias de classificação
 
-## Estrutura do projeto
+- 🍎 Maçã
+- 🍊 Laranja
+- 🍌 Banana
+
+### Algoritmo utilizado
+
+O projeto utiliza o algoritmo **Decision Tree Classifier**, disponibilizado pela biblioteca scikit-learn.
+
+Uma árvore de decisão realiza classificações por meio de condições organizadas em uma estrutura semelhante a uma árvore.
+
+Exemplo conceitual:
+
+```text
+                 Peso > 190 g?
+                 /          \
+               Sim          Não
+               |             |
+            Laranja      Verificar cor
+```
+
+O exemplo acima é apenas ilustrativo e não representa necessariamente as regras aprendidas pelo modelo atual.
+
+## 📁 Estrutura do projeto
 
 ```text
 Projetos_de_IA/
 ├── .venv/
 ├── minha_ia.py
-└── README.md
+├── README.md
+└── README_EN.md
 ```
 
-- `.venv/` — ambiente virtual Python.
-- `minha_ia.py` — código principal da aplicação.
-- `README.md` — documentação do projeto.
+| Arquivo / Diretório | Descrição |
+|---|---|
+| `.venv/` | Ambiente virtual Python |
+| `minha_ia.py` | Código principal da aplicação |
+| `README.md` | Documentação em português |
+| `README_EN.md` | Documentação em inglês |
 
-> A pasta `.venv` contém o ambiente virtual Python e não deve ser incluída no controle de versão.
+> O diretório `.venv/` é utilizado para isolar as dependências do projeto e não deve ser versionado.
 
-## Requisitos
+## 🚀 Instalação e execução
 
-Para executar o projeto, é necessário ter instalado:
+### Pré-requisitos
 
-- Python 3
-- pip
-- Git (opcional, para controle de versão)
+Antes de iniciar, certifique-se de possuir:
 
-## Instalação
+- Python 3 instalado
+- pip disponível
+- Git instalado (opcional)
 
 ### 1. Clonar o repositório
 
@@ -75,13 +111,11 @@ Para executar o projeto, é necessário ter instalado:
 git clone URL_DO_REPOSITORIO
 ```
 
-Entre na pasta do projeto:
+Acesse o diretório do projeto:
 
 ```bash
 cd Projetos_de_IA
 ```
-
-> Substitua `URL_DO_REPOSITORIO` pelo endereço real do repositório Git.
 
 ### 2. Criar o ambiente virtual
 
@@ -97,245 +131,76 @@ No Linux:
 source .venv/bin/activate
 ```
 
-### 4. Instalar a biblioteca necessária
+### 4. Instalar as dependências
 
 ```bash
 python -m pip install scikit-learn
 ```
 
-## Como executar
-
-Com o ambiente virtual ativado, execute:
+### 5. Executar a aplicação
 
 ```bash
 python minha_ia.py
 ```
 
-O programa apresentará as previsões realizadas pelo modelo e, conforme a etapa de desenvolvimento, informações sobre seu desempenho.
+Após a execução, o programa apresentará as previsões geradas pelo modelo, conforme a implementação atual.
 
-## Conceitos de Machine Learning utilizados
+## 📚 Conceitos aplicados
 
 ### Aprendizado supervisionado
 
-O modelo recebe exemplos que possuem características e categorias conhecidas. Durante o treinamento, ele utiliza esses exemplos para aprender a classificar novos dados.
+O aprendizado supervisionado utiliza dados previamente classificados para ensinar um modelo a reconhecer padrões e realizar previsões.
+
+### Classificação
+
+A classificação é uma tarefa de Machine Learning na qual o modelo atribui uma categoria a uma determinada entrada com base nos padrões aprendidos.
 
 ### Árvore de decisão
 
-Uma árvore de decisão é um modelo que realiza decisões por meio de condições.
+Uma árvore de decisão organiza regras de classificação em uma estrutura hierárquica de decisões.
 
-Exemplo simplificado:
+### Treinamento e avaliação
 
-```text
-Peso > 190 gramas?
-├── Sim: Laranja
-└── Não: Verificar a cor
-```
+A separação entre dados de treinamento e teste permite avaliar o comportamento do modelo em exemplos que não foram utilizados durante o treinamento.
 
-### Treinamento e teste
+Essa abordagem ajuda a verificar a capacidade de generalização do modelo.
 
-Os dados podem ser divididos em dois grupos:
+## 📈 Roadmap
 
-- **Treinamento:** utilizados para ensinar o modelo.
-- **Teste:** utilizados para avaliar o modelo com exemplos que não participaram do treinamento.
+- [x] Configuração inicial do ambiente Python
+- [x] Implementação inicial de um modelo de classificação
+- [x] Utilização do algoritmo Decision Tree
+- [ ] Separação entre dados de treinamento e teste
+- [ ] Implementação de métricas de avaliação
+- [ ] Análise da precisão do modelo
+- [ ] Organização das dependências do projeto
+- [ ] Expansão e melhoria do conjunto de dados
+- [ ] Aprimoramento da estrutura do código
 
-Essa separação ajuda a verificar se o modelo consegue generalizar para dados novos.
+## 📌 Status
 
-## Status do projeto
+**Em desenvolvimento**
 
-**Em desenvolvimento.**
+O projeto encontra-se em sua fase inicial, com foco na implementação e compreensão dos fundamentos de Machine Learning.
 
-O projeto está na fase inicial de aprendizado e implementação dos fundamentos de Machine Learning.
+As funcionalidades serão aprimoradas gradualmente conforme a evolução do projeto.
 
-As próximas etapas incluem:
+## ⚠️ Limitações
 
-- Separação dos dados de treinamento e teste.
-- Avaliação da precisão do modelo.
-- Análise das previsões.
-- Melhorias na organização do código.
-- Expansão do conjunto de dados.
-- Evolução do modelo de classificação.
+Os dados utilizados nesta etapa possuem finalidade exclusivamente educacional.
 
-## Observação
+O modelo ainda não foi desenvolvido ou validado para aplicações reais de identificação de frutas.
 
-Os dados utilizados atualmente são exemplos didáticos e simplificados.
+Sua finalidade é demonstrar conceitos básicos de treinamento, classificação e previsão utilizando Machine Learning.
 
-O modelo ainda não representa um sistema confiável de identificação de frutas no mundo real. Seu objetivo principal é demonstrar os conceitos básicos de treinamento e classificação de modelos de aprendizado de máquina.
-
-## Autor
+## 👨‍💻 Autor
 
 **Code Four Solutions**
 
-Projeto educacional de Inteligência Artificial desenvolvido com Python.
+Desenvolvido como parte de um projeto de estudos em Inteligência Artificial e Machine Learning.
 
+---
 
-
-# Artificial Intelligence Project — Fruit Classifier
-
-## About the Project
-
-This project aims to develop a simple Artificial Intelligence application using Python and Machine Learning techniques.
-
-The application uses a Decision Tree model to classify fruits based on specific features, such as weight and color code.
-
-The project is being developed step by step, focusing on learning the fundamentals of Python programming, data preparation, model training, and performance evaluation.
-
-## Project Goals
-
-- Learn the fundamentals of Artificial Intelligence.
-- Understand how Machine Learning works.
-- Prepare datasets for model training.
-- Train a classification model.
-- Make predictions using new data.
-- Evaluate model performance.
-- Apply good code organization and documentation practices.
-
-## Technologies Used
-
-- **Python** — programming language.
-- **scikit-learn** — Machine Learning library.
-- **Decision Tree Classifier** — classification algorithm based on decision trees.
-- **Visual Studio Code** — development environment.
-- **Git** — version control system.
-
-## How It Works
-
-The model receives numerical features describing a fruit:
-
-| Feature | Description |
-|---|---|
-| Weight | Fruit weight in grams |
-| Color code | Numerical value representing the fruit's color |
-
-Based on the examples provided during training, the model learns patterns and uses them to predict the category of a new fruit.
-
-The categories used in this stage are:
-
-- Apple
-- Orange
-- Banana
-
-## Project Structure
-
-```text
-Projetos_de_IA/
-├── .venv/
-├── minha_ia.py
-├── README.md
-└── README_EN.md
-```
-
-- `.venv/` — Python virtual environment.
-- `minha_ia.py` — main application source code.
-- `README.md` — Portuguese project documentation.
-- `README_EN.md` — English project documentation.
-
-> The `.venv` directory contains the Python virtual environment and should not be included in version control.
-
-## Requirements
-
-To run this project, you need:
-
-- Python 3
-- pip
-- Git (optional, for version control)
-
-## Installation
-
-### 1. Clone the repository
-
-```bash
-git clone REPOSITORY_URL
-```
-
-Navigate to the project directory:
-
-```bash
-cd Projetos_de_IA
-```
-
-> Replace `REPOSITORY_URL` with the actual Git repository URL.
-
-### 2. Create a virtual environment
-
-```bash
-python3 -m venv .venv
-```
-
-### 3. Activate the virtual environment
-
-On Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-### 4. Install the required library
-
-```bash
-python -m pip install scikit-learn
-```
-
-## How to Run
-
-With the virtual environment activated, run:
-
-```bash
-python minha_ia.py
-```
-
-The program will display the predictions made by the model and, depending on the development stage, information about its performance.
-
-## Machine Learning Concepts
-
-### Supervised Learning
-
-The model receives examples with known features and categories. During training, it uses these examples to learn how to classify new data.
-
-### Decision Tree
-
-A decision tree is a model that makes decisions based on conditions.
-
-Simplified example:
-
-```text
-Weight > 190 grams?
-├── Yes: Orange
-└── No: Check the color
-```
-
-### Training and Testing
-
-The dataset can be divided into two groups:
-
-- **Training set:** used to teach the model.
-- **Test set:** used to evaluate the model with examples that were not used during training.
-
-This separation helps determine whether the model can generalize to new data.
-
-## Project Status
-
-**In development.**
-
-The project is currently in its initial learning and implementation stage, covering the fundamentals of Machine Learning.
-
-Planned next steps include:
-
-- Splitting the dataset into training and testing sets.
-- Evaluating model accuracy.
-- Analyzing predictions.
-- Improving code organization.
-- Expanding the dataset.
-- Enhancing the classification model.
-
-## Disclaimer
-
-The data currently used are simplified educational examples.
-
-The model is not yet a reliable real-world fruit identification system. Its main purpose is to demonstrate the basic concepts of training and classification in Machine Learning.
-
-## Author
-
-**Code Four Solutions**
-
-Educational Artificial Intelligence project developed with Python.
-
+<p align="center">
+  <strong>Explorando Inteligência Artificial, uma etapa de cada vez.</strong>
+</p>
